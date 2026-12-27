@@ -31,11 +31,11 @@ simple installation.
 ## Install
 
 ```sh
-cargo install m2html
+cargo install --git https://github.com/ecoreal/m2html m2html   # straight from Git — works today
 ```
 
 ```sh
-pip install m2html
+pip install git+https://github.com/ecoreal/m2html   # straight from Git — works today
 ```
 
 The Python package is built with PyO3 and maturin.
